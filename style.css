@@ -1,0 +1,240 @@
+/* ===== RESET & BASE ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 40px;
+  background-color: #1e293b;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #60a5fa;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #60a5fa;
+}
+
+/* ===== HERO ===== */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 16px;
+  color: #f1f5f9;
+}
+
+.hero h1 span {
+  color: #60a5fa;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #94a3b8;
+  margin-bottom: 32px;
+}
+
+.btn {
+  background-color: #2563eb;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: background-color 0.3s, transform 0.2s;
+  display: inline-block;
+}
+
+.btn:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* ===== SECTIONS ===== */
+.section {
+  padding: 70px 60px;
+}
+
+.section h2 {
+  font-size: 32px;
+  color: #60a5fa;
+  margin-bottom: 30px;
+  border-left: 4px solid #2563eb;
+  padding-left: 16px;
+}
+
+/* ===== ABOUT ===== */
+.about-box {
+  background-color: #1e293b;
+  padding: 30px;
+  border-radius: 12px;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #cbd5e1;
+  max-width: 700px;
+}
+
+/* ===== SKILLS ===== */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  max-width: 600px;
+}
+
+.skill-card {
+  background-color: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  color: #60a5fa;
+  transition: transform 0.2s, background-color 0.2s;
+  cursor: default;
+}
+
+.skill-card:hover {
+  transform: translateY(-4px);
+  background-color: #2563eb;
+  color: white;
+}
+
+/* ===== PROJECTS ===== */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.project-card {
+  background-color: #1e293b;
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid #334155;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: #2563eb;
+}
+
+.project-card h3 {
+  color: #f1f5f9;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.project-card p {
+  color: #94a3b8;
+  font-size: 15px;
+  margin-bottom: 14px;
+  line-height: 1.6;
+}
+
+.tag {
+  background-color: #2563eb;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-right: 6px;
+}
+
+/* ===== CONTACT ===== */
+.contact-box {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 500px;
+}
+
+.contact-box input,
+.contact-box textarea {
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid #334155;
+  border-radius: 8px;
+  background-color: #1e293b;
+  color: #e2e8f0;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.contact-box input:focus,
+.contact-box textarea:focus {
+  border-color: #2563eb;
+}
+
+.contact-box textarea {
+  height: 120px;
+  resize: none;
+}
+
+.contact-box button {
+  background-color: #2563eb;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.contact-box button:hover {
+  background-color: #1d4ed8;
+}
+
+#contact-output {
+  color: #4ade80;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 24px;
+  background-color: #1e293b;
+  color: #64748b;
+  font-size: 14px;
+}

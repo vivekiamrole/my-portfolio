@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vivek Kumar - Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar">
+      <div class="logo">Vivek Kumar</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero">
+      <h1>Namaste, Main Hoon <span id="typed-name">Vivek Kumar</span> 👋</h1>
+      <p>Full-Stack Developer | Cloud Enthusiast | Linux Lover</p>
+      <a href="#contact" class="btn">Mujhse Baat Karo 🚀</a>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="section" id="about">
+      <h2>About Me</h2>
+      <div class="about-box">
+        <p>
+          Main ek <strong>Junior Developer</strong> hoon jo Full-Stack
+          development seekh raha hoon. Mujhe Linux, AWS, Docker aur ab
+          HTML/CSS/JS aata hai. Mera goal hai ek strong developer banna! 💪
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section class="section" id="skills">
+      <h2>My Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">🐧 Linux</div>
+        <div class="skill-card">☁️ AWS EC2</div>
+        <div class="skill-card">🐳 Docker</div>
+        <div class="skill-card">⚙️ Ansible</div>
+        <div class="skill-card">🌿 Kubernetes</div>
+        <div class="skill-card">🔧 Terraform</div>
+        <div class="skill-card">🌐 HTML</div>
+        <div class="skill-card">🎨 CSS</div>
+        <div class="skill-card">⚡ JavaScript</div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section class="section" id="projects">
+      <h2>My Projects</h2>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <h3>🌐 Portfolio Website</h3>
+          <p>HTML, CSS aur JS se banaya mera pehla portfolio!</p>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JS</span>
+        </div>
+
+        <div class="project-card">
+          <h3>☁️ AWS EC2 Deploy</h3>
+          <p>EC2 pe website deploy ki Nginx aur Apache ke saath.</p>
+          <span class="tag">AWS</span>
+          <span class="tag">Nginx</span>
+          <span class="tag">Linux</span>
+        </div>
+
+        <div class="project-card">
+          <h3>🐳 Docker Project</h3>
+          <p>Docker containers mein application run kiya.</p>
+          <span class="tag">Docker</span>
+          <span class="tag">Linux</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="section" id="contact">
+      <h2>Contact Me</h2>
+      <div class="contact-box">
+        <input type="text" id="contact-name" placeholder="Tumhara naam" />
+        <input type="email" id="contact-email" placeholder="Tumhari email" />
+        <textarea id="contact-msg" placeholder="Kya kehna hai?"></textarea>
+        <button onclick="sendMessage()">Message Bhejo 📨</button>
+        <p id="contact-output"></p>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <p>Made with ❤️ by Vivek Kumar | 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
